@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:19:54.417Z",
+  "updatedAt": "2026-12-16T17:20:00.090Z",
   "empresas": {
     "energia": {
       "tit|2|01760|20260902": {
@@ -356,7 +356,9 @@
       "tit|52306|02504|20261115": {
         "status": "notificacao",
         "atualizadoEm": "2026-12-16T17:19:45.445Z",
-        "compartilhadoAtualizadoEm": "2026-12-16T17:19:46.207Z"
+        "compartilhadoAtualizadoEm": "2026-12-16T17:20:00.090Z",
+        "envioNotificacao": "2026-12-16",
+        "envioNotificacaoAtualizadoEm": "2026-12-16T17:19:59.346Z"
       }
     },
     "gestao": {
